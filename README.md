@@ -1,2 +1,8 @@
-# Lan2Server
-This Mod transforms World in Lan from the Minecraft to Server from Minecraft And No Need Radmin VPN 
+# LAN2Server (Minecraft Forge 1.20.1)
+
+Comando disponivel no cliente:
+
+`/ativar Server <porta> <confirmarPorta>`
+
+Exemplo:
+`/ativar Server 25565 25565`
